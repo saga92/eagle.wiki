@@ -52,10 +52,11 @@ docker build -t eagle-ubuntu .
 ```
 
 
-## Step 5: Run eagle
+## Step 6: Run eagle
 
 ```
 source ./env.sh
 python runserver.py 
+cd worker
 python worker.py
 ```
