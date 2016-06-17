@@ -2,6 +2,9 @@
 
 Requirements: Ubuntu 14.04, python2, docker, Mysql, RabbitMQ
 
+## Step 0: Installing docker engine
+
+reference official install [guide](https://docs.docker.com/engine/installation/)
 ## Step 1: Running mysql and rabbitmq
 
 ```
