@@ -8,7 +8,7 @@ reference official install [guide](https://docs.docker.com/engine/installation/)
 ## Step 1: Running mysql and rabbitmq
 
 ```
-docker run --name dev-mysql -e MYSQL_ROOT_PASSWORD=root123 -d daocloud.io/library/mysql:5.5
+docker run --name dev-mysql -e MYSQL_ROOT_PASSWORD=root -d daocloud.io/library/mysql:5.5
 ```
 
 ```
