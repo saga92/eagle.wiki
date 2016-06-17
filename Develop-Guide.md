@@ -18,7 +18,7 @@ docker run -d --hostname my-rabbit --name dev-rabbit -e RABBITMQ_DEFAULT_USER=ro
 ## Step 2: Install python dependencies
 
 ```
-sudo apt-get install libmysqlclient-dev
+sudo apt-get install mysql-client libmysqlclient-dev
 ```
 
 ```
@@ -31,7 +31,7 @@ virtualenv venv
 . venv/bin/activate
 pip install -r requirements.txt
 ```
-### Step 5: import databases
+### Step 3: import databases
 
 ```
 mysql -h (dev-mysql ip) -uroot -p
@@ -43,6 +43,14 @@ source schemas.sql
 ```
 modify worker_cfg.py eagle_cfg.py
 ```
+
+## Step 5: Create docker imgae
+
+```
+cd images
+docker build -t eagle-ubuntu .
+```
+
 
 ## Step 5: Run eagle
 
