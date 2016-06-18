@@ -31,7 +31,7 @@ virtualenv venv
 . venv/bin/activate
 pip install -r requirements.txt
 ```
-### Step 3: Import databases
+## Step 3: Import databases
 
 ```
 mysql -h $( docker inspect dev-mysql| grep IPAddress\"| head -1|awk -F\" '{print $4}') -uroot -proot123 < ./schema.sql
