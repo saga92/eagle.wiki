@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ### Step 3: import databases
 
 ```
-mysql -h (dev-mysql ip) -uroot -proot123 < ./schema.sql
+mysql -h $( docker inspect dev-mysql| grep IPAddress\"| head -1|awk -F\" '{print $4}') -uroot -proot123 < ./schema.sql
 ```
 
 ## Step 4: Modify configure files
