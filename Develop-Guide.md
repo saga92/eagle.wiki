@@ -34,14 +34,14 @@ pip install -r requirements.txt
 ### Step 3: import databases
 
 ```
-mysql -h (dev-mysql ip) -uroot -p
-source schemas.sql
+mysql -h (dev-mysql ip) -uroot -proot123 < ./schema.sql
 ```
 
 ## Step 4: Modify configure files
 
 ```
-modify worker_cfg.py eagle_cfg.py
+vim worker_cfg.py
+vim eagle_cfg.py
 ```
 
 ## Step 5: Create docker imgae
@@ -57,6 +57,5 @@ docker build -t eagle-ubuntu .
 ```
 source ./env.sh
 python runserver.py 
-cd worker
-python worker.py
+python worker/worker.py
 ```
