@@ -1,4 +1,4 @@
-# Develop Guide
+# Deploy Guide
 
 Requirements: Ubuntu 14.04, python2, docker, Mysql, RabbitMQ
 
