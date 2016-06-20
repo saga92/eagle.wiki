@@ -1,6 +1,7 @@
 ###restart instance
 *fontend sends*:
 ```
+request_url: /restart_ins
 {
   container_serial: 'aabbccddd',
   user_name: 'xxx'
