@@ -8,11 +8,11 @@ reference official install [guide](https://docs.docker.com/engine/installation/)
 ## Step 1: Running mysql and rabbitmq
 
 ```
-docker run --name dev-mysql -e MYSQL_ROOT_PASSWORD=root123 -d daocloud.io/library/mysql:5.5
+docker run --name dev-mysql -e MYSQL_ROOT_PASSWORD=root123 -p 3306:3306 -d daocloud.io/library/mysql:5.5
 ```
 
 ```
-docker run -d --hostname my-rabbit --name dev-rabbit -e RABBITMQ_DEFAULT_USER=root -e RABBITMQ_DEFAULT_PASS=root daocloud.io/rabbitmq:3-management
+docker run -d --hostname my-rabbit --name dev-rabbit -e RABBITMQ_DEFAULT_USER=root -e RABBITMQ_DEFAULT_PASS=root -p 5672:5672 -p 15672:15672 daocloud.io/rabbitmq:3-management
 ```
 
 ## Step 2: Install python dependencies
