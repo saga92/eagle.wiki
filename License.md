@@ -1,5 +1,5 @@
-Flask
-Bootstrap
-Jquery
-angularJS
-font-awesome
++ Flask
++ Bootstrap
++ Jquery
++ angularJS
++ font-awesome
