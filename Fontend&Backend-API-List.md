@@ -1,3 +1,14 @@
+```
+0x1 ok
+0x2 Unknown problem
+0x3 APIError
+0x4 Username have been occupied by others
+0x5 Email has been occupied by others
+0x6 wrong password
+0x7 Username not found
+```
+
+
 ###list instance
 *fontend request*:
 ```
