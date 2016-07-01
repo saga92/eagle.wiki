@@ -7,6 +7,8 @@
 0x5 Email has been occupied by others
 0x6 wrong password
 0x7 Username not found
+0x8 container name occupied
+0x9 container not exist
 ```
 
 
