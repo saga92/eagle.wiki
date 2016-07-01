@@ -49,6 +49,8 @@ request_url: POST /restart_ins
 {
   code: 'ok',
   message: 'restart successful',
-  container_serial: 'aaabbbcccddd'
+  container_serial: 'aaabbbcccddd',
+  host: '',
+  port: 0
 }
 ```
