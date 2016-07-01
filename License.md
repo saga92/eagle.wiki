@@ -1,4 +1,7 @@
 + Flask
++ Flask-SQLAlchemy
++ pika
++ docker-py
 + Bootstrap
 + Jquery
 + angularJS
