@@ -1,5 +1,5 @@
 + Flask
-+ Flask-SQLAlchemy
++ SQLAlchemy
 + pika
 + docker-py
 + Bootstrap
