@@ -1,6 +1,6 @@
 # Deploy Guide
 
-Requirements: Ubuntu 14.04, python2, docker, Mysql, RabbitMQ
+Requirements: Ubuntu 14.04, python2, docker, PostgreSQL, RabbitMQ
 
 ## Step 0: Installing docker engine
 
