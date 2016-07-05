@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ## Step 3: Import databases
 
 ```
-psql -Uroot -h127.0.0.1 -p5432 -d eagle < ./schema.sql
+PGPASSWORD=root psql -Uroot -h127.0.0.1 -p5432 -d eagle < ./schema.sql
 ```
 
 ## Step 4: Modify configure files
