@@ -18,7 +18,7 @@ docker run -d --hostname my-rabbit --name dev-rabbit -e RABBITMQ_DEFAULT_USER=ro
 ## Step 2: Install python dependencies
 
 ```
-sudo apt-get install postgres-client
+sudo apt-get install postgresql-client
 ```
 
 ```
