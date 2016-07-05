@@ -5,10 +5,10 @@ Requirements: Ubuntu 14.04, python2, docker, Mysql, RabbitMQ
 ## Step 0: Installing docker engine
 
 reference official install [guide](https://docs.docker.com/engine/installation/)
-## Step 1: Running mysql and rabbitmq
+## Step 1: Running postgres and rabbitmq
 
 ```
-docker run --name dev-mysql -e MYSQL_ROOT_PASSWORD=root -p 3306:3306 -d daocloud.io/library/mysql:5.5
+docker run --name dev-postgres -e POSTGRES_USER=root -e POSTGRES_PASSWORD=root -e POSTGRES_DB=eagle -p 5432:5432 -d postgres:9.3
 ```
 
 ```
@@ -18,7 +18,7 @@ docker run -d --hostname my-rabbit --name dev-rabbit -e RABBITMQ_DEFAULT_USER=ro
 ## Step 2: Install python dependencies
 
 ```
-sudo apt-get install mysql-client libmysqlclient-dev
+sudo apt-get install postgres-client
 ```
 
 ```
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ## Step 3: Import databases
 
 ```
-mysql -h $( docker inspect dev-mysql| grep IPAddress\"| head -1|awk -F\" '{print $4}') -uroot -proot123 < ./schema.sql
+psql -Uroot -h127.0.0.1 -p5432 -d eagle < ./schema.sql
 ```
 
 ## Step 4: Modify configure files
