@@ -56,3 +56,22 @@ request_url: POST /restart_ins
   port: 0
 }
 ```
+
+###modify profile
+*fontend request*:
+```
+request_url: POST /profile
+{
+  id: 'xxx',
+  username: 'xxx',
+  password: 'xxx',
+  email: 'xxx'
+}
+```
+*backend response*:
+```
+{
+  code: '0x1',
+  message: 'modify profile successful'
+}
+```
