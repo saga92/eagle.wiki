@@ -60,7 +60,7 @@ request_url: POST /restart_ins
 ###modify username
 *fontend request*:
 ```
-request_url: POST /profile
+request_url: POST /modify_username
 {
   id: 'xxx',
   username: 'xxx'
@@ -77,7 +77,7 @@ request_url: POST /profile
 ###modify email
 *fontend request*:
 ```
-request_url: POST /profile
+request_url: POST /modify_email
 {
   id: 'xxx',
   email: 'xxx'
@@ -94,7 +94,7 @@ request_url: POST /profile
 ###modify password
 *fontend request*:
 ```
-request_url: POST /profile
+request_url: POST /modify_password
 {
   id: 'xxx',
   password: 'xxx'
