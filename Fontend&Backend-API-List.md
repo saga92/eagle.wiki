@@ -57,14 +57,29 @@ request_url: POST /restart_ins
 }
 ```
 
-###modify profile
+###modify username
 *fontend request*:
 ```
 request_url: POST /profile
 {
   id: 'xxx',
-  username: 'xxx',
-  password: 'xxx',
+  username: 'xxx'
+}
+```
+*backend response*:
+```
+{
+  code: '0x1',
+  message: 'modify username successful'
+}
+```
+
+###modify email
+*fontend request*:
+```
+request_url: POST /profile
+{
+  id: 'xxx',
   email: 'xxx'
 }
 ```
@@ -72,6 +87,23 @@ request_url: POST /profile
 ```
 {
   code: '0x1',
-  message: 'modify profile successful'
+  message: 'modify email successful'
+}
+```
+
+###modify password
+*fontend request*:
+```
+request_url: POST /profile
+{
+  id: 'xxx',
+  password: 'xxx'
+}
+```
+*backend response*:
+```
+{
+  code: '0x1',
+  message: 'modify password successful'
 }
 ```
