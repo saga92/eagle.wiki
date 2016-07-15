@@ -62,7 +62,7 @@ request_url: POST /restart_ins
 ```
 request_url: POST /modify_username
 {
-  id: 'xxx',
+  user_id: xxx,
   username: 'xxx'
 }
 ```
@@ -79,7 +79,7 @@ request_url: POST /modify_username
 ```
 request_url: POST /modify_email
 {
-  id: 'xxx',
+  user_id: xxx,
   email: 'xxx'
 }
 ```
@@ -96,7 +96,7 @@ request_url: POST /modify_email
 ```
 request_url: POST /modify_password
 {
-  id: 'xxx',
+  user_id: xxx,
   password: 'xxx'
 }
 ```
